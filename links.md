@@ -16,3 +16,5 @@ The following is a list of authors/blogs/videos that I read/watch and often retu
 5. [https://www.youtube.com/@AswathDamodaranonValuation](https://www.youtube.com/@AswathDamodaranonValuation) - Aswath Damodaran lectures (finance related)
 
 6. [https://randomascii.wordpress.com/](https://randomascii.wordpress.com/) - Bruce Dawson, A googler working on Chrome on Windows
+
+7. [https://tomverbeure.github.io/](https://tomverbeure.github.io/) - Tom, Electronics; DSP
