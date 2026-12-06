@@ -14,5 +14,5 @@ npm run build:drafts
 
 ```
 cd .bin
-npm serve
+npm run serve
 ```
